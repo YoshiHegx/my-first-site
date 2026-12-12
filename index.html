@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Furniture — discover furniture and inspiration for your home.">
+    <title>Furniture — Discover Our New Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body class="page">
+    <header class="header">
+      <a class="logo" href="#home" aria-label="Furniture home">
+        <img src="assets/logo-furniture.png" alt="Furniture">
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation" data-menu-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="navigation" id="main-navigation" aria-label="Main navigation">
+        <a class="navigation__link" href="#home">Home</a>
+        <div class="services">
+          <button class="navigation__link services__button" type="button" data-services-button aria-expanded="false" aria-controls="services-menu">
+            Services <span aria-hidden="true">⌄</span>
+          </button>
+          <div class="services__menu" id="services-menu" data-services-menu hidden>
+            <p class="services__heading">Services <span aria-hidden="true"></span></p>
+            <a href="#inspiration">Room Inspirations</a>
+            <a href="#care">Furniture Care Guide</a>
+            <a href="#samples">Free Fabric Samples</a>
+            <a href="#shopping">Personal Shopping</a>
+          </div>
+        </div>
+        <a class="navigation__link" href="#steps">Doctors</a>
+        <a class="navigation__link" href="#range">Products</a>
+        <a class="navigation__link" href="#instagram">Gallery</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img class="hero__image" src="assets/hero-living-room.jpg" alt="Bright living room with a chair and indoor plant">
+        <div class="hero__card">
+          <span class="eyebrow">New Arrival</span>
+          <h1 id="hero-title">Discover Our<br>New Collection</h1>
+          <p>Check it out by pressing the button below!</p>
+          <a class="button hero__button" href="#range">BUY NOW</a>
+        </div>
+      </section>
+
+      <section class="benefits" aria-label="Our benefits">
+        <article class="benefit">
+          <span class="benefit__icon" aria-hidden="true">♧</span>
+          <div><h2>Free Delivery</h2><p>Shipping to every corner of UK.</p></div>
+        </article>
+        <article class="benefit">
+          <span class="benefit__icon" aria-hidden="true">◴</span>
+          <div><h2>Support 24/7</h2><p>Always on line.</p></div>
+        </article>
+        <article class="benefit">
+          <span class="benefit__icon" aria-hidden="true">◇</span>
+          <div><h2>100% Authentic</h2><p>Trust.</p></div>
+        </article>
+      </section>
+
+      <section class="section inspiration" id="inspiration" aria-labelledby="inspiration-title">
+        <div class="section__heading">
+          <h2 id="inspiration-title">Inspiration Collection</h2>
+          <p>Take a glance — give us a chance!</p>
+        </div>
+        <div class="inspiration__gallery">
+          <button class="gallery-arrow" type="button" data-gallery-prev aria-label="Previous inspiration">←</button>
+          <div class="inspiration__viewport">
+            <div class="inspiration__track" data-gallery-track>
+              <img class="inspiration__image" src="assets/inspiration-01.jpg" alt="inspiration-01">
+              <img class="inspiration__image" src="assets/inspiration-02.jpg" alt="inspiration-02">
+              <img class="inspiration__image" src="assets/inspiration-03.jpg" alt="inspiration-03">
+              <img class="inspiration__image" src="assets/inspiration-04.jpg" alt="inspiration-04">
+              <img class="inspiration__image" src="assets/inspiration-05.jpg" alt="inspiration-05">
+              <img class="inspiration__image" src="assets/inspiration-06.jpg" alt="inspiration-06">
+              <img class="inspiration__image" src="assets/inspiration-07.jpg" alt="inspiration-07">
+              <img class="inspiration__image" src="assets/inspiration-08.jpg" alt="inspiration-08">
+              <img class="inspiration__image" src="assets/inspiration-09.jpg" alt="inspiration-09">
+            </div>
+          </div>
+          <button class="gallery-arrow" type="button" data-gallery-next aria-label="Next inspiration">→</button>
+        </div>
+      </section>
+
+      <section class="beautify" id="care" aria-labelledby="beautify-title">
+        <div class="beautify__inner">
+          <div class="beautify__content">
+            <h2 id="beautify-title">Beautify Your Space</h2>
+            <p>Structuring a nice and cozy enviroment is the best you can do for yourself.</p>
+            <a class="button" href="#range">LEARN MORE</a>
+          </div>
+          <div class="beautify__visual">
+            <img class="beautify__decoration" src="assets/beautify-decoration.png" alt="" aria-hidden="true">
+            <img class="beautify__portrait" src="assets/beautify-portrait.jpg" alt="Woman">
+          </div>
+        </div>
+      </section>
+
+      <section class="section range" id="range" aria-labelledby="range-title">
+        <div class="section__heading"><h2 id="range-title">Browse The Range</h2></div>
+        <div class="range__tabs" role="group" aria-label="Choose a room category">
+          <button class="range__tab is-active" type="button" data-range-tab="dining" aria-pressed="true">Dining</button>
+          <button class="range__tab" type="button" data-range-tab="living" aria-pressed="false">Living</button>
+          <button class="range__tab" type="button" data-range-tab="bedroom" aria-pressed="false">Bedroom</button>
+        </div>
+        <div class="range__cards" data-range-cards>
+          <article class="range__card">
+            <img data-range-image="0" src="assets/range-dining-01.jpg" alt="Dining room interior, view 1">
+          </article>
+          <article class="range__card">
+            <img data-range-image="1" src="assets/range-dining-02.jpg" alt="Dining room interior, view 2">
+          </article>
+          <article class="range__card">
+            <img data-range-image="2" src="assets/range-dining-03.jpg" alt="Dining room interior, view 3">
+          </article>
+        </div>
+      </section>
+
+      <section class="section steps-section" id="steps" aria-labelledby="steps-title">
+        <div class="section__heading">
+          <h2 id="steps-title">How It Works</h2>
+          <p>Just take a look:</p>
+        </div>
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-card__image"><img src="assets/step-purchase-securely.jpg" alt="Customer choosing furniture online"><span>1.</span></div>
+            <h3>Purchase Securely</h3>
+            <p>Don't be worried, you can check all our licenses.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-card__image"><img src="assets/step-ships-from-warehouse.jpg" alt="Furniture warehouse building"><span>2.</span></div>
+            <h3>Ships From Warehouse</h3>
+            <p>Directly from there.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-card__image"><img src="assets/step-style-your-room.jpg" alt="Styled room with a pendant light and plants"><span>3.</span></div>
+            <h3>Style Your Room</h3>
+            <p>Build your HOME.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="mailing" id="samples" aria-labelledby="mailing-title">
+        <h2 id="mailing-title">Join Our Mailing List</h2>
+        <button class="button" type="button" data-signup-open>Sign up</button>
+      </section>
+
+      <section class="faq section" aria-labelledby="faq-title">
+        <h2 class="faq__title" id="faq-title">Frequently Asked Questions</h2>
+        <div class="faq__list">
+          <article class="faq__item">
+            <button class="faq__question" type="button" data-faq-button aria-expanded="false">What does the fox say?<span aria-hidden="true">+</span></button>
+            <p class="faq__answer" data-faq-answer hidden>Di-ding ding ding ding ding ding!</p>
+          </article>
+          <article class="faq__item">
+            <button class="faq__question" type="button" data-faq-button aria-expanded="false">How to buy the furniture I want if my wife doesn’t listen to me :( ?<span aria-hidden="true">+</span></button>
+            <p class="faq__answer" data-faq-answer hidden>Divorce.</p>
+          </article>
+          <article class="faq__item">
+            <button class="faq__question" type="button" data-faq-button aria-expanded="false">Are those sofas tasty because my dog will eat it anyway?<span aria-hidden="true">+</span></button>
+            <p class="faq__answer" data-faq-answer hidden>Get well soon crazy.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="instagram">
+      <div class="footer__inner">
+        <div class="footer__about">
+          <h2>Beauty Care</h2>
+          <h3>Follow Us</h3>
+          <a href="#home">Info</a>
+          <a href="#samples">Contacts</a>
+        </div>
+        <div class="instagram-shop">
+          <h2>Instagram Shop</h2>
+          <div class="instagram-shop__grid">
+            <img src="assets/instagram-shelf.jpg" alt="Home decor shelf">
+            <img src="assets/instagram-bedroom.jpg" alt="Bedroom decor">
+            <img src="assets/instagram-textile.jpg" alt="Textile wall decoration">
+            <img src="assets/instagram-kitchen.jpg" alt="Bright kitchen interior">
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="cookie-overlay" data-cookie-overlay>
+      <section class="cookie-banner" role="dialog" aria-modal="true" aria-labelledby="cookie-title">
+        <div><h2 id="cookie-title">This website uses cookies.</h2><p>We only save necessary data.</p></div>
+        <div class="cookie-banner__actions">
+          <button class="button button--decline" type="button" data-cookie-decline>Decline</button>
+          <button class="button" type="button" data-cookie-accept>Accept</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="modal" data-signup-modal hidden>
+      <button class="modal__backdrop" type="button" aria-label="Close sign up window" data-signup-close></button>
+      <section class="signup-dialog" role="dialog" aria-modal="true" aria-labelledby="signup-title">
+        <button class="modal__close" type="button" aria-label="Close window" data-signup-close>×</button>
+        <h2 id="signup-title">Sign up</h2>
+        <p>Sign up to receive inspiration, product updates,<br>and special offers from our team.</p>
+        <form class="signup-form" data-signup-form novalidate>
+          <label class="sr-only" for="signup-email">Email</label>
+          <input id="signup-email" name="email" type="email" placeholder="example@gmail.com" autocomplete="email" required>
+          <label class="sr-only" for="signup-password">Password</label>
+          <input id="signup-password" name="password" type="password" placeholder="password" autocomplete="new-password" required minlength="6">
+          <button class="button signup-form__submit" type="submit">Submit</button>
+          <p class="form-message" data-signup-message aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+  </body>
+</html>
